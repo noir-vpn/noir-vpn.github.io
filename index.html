@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noir: открытые проекты</title><meta name="description" content="Что мы меряем для себя и отдаём всем: какие сайты открываются из России, списки для роутеров, Википедия по минутам."><link rel="canonical" href="https://noir-vpn.github.io/">
+<meta name="theme-color" content="#0B0B0C"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B0B0C'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23E11D2E'/%3E%3C/svg%3E">
+<!-- proverka -->
+<style>@font-face{font-family:Geist;src:url(/geist.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--bg:#0B0B0C;--fg:#F4F4F5;--dim:#A0A0A6;--line:#232327;--card:#141417;--red:#E11D2E;--ok:#4ADE80;--mid:#FBBF24;--bad:#F87171;--geo:#93C5FD}
+*{box-sizing:border-box}html{color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 Geist,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+main,header,footer{max-width:760px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding-top:22px;font-size:15px}
+a{color:inherit;text-decoration:underline;text-decoration-color:#52525B;text-underline-offset:3px}a:hover{text-decoration-color:var(--fg)}
+header a{text-decoration:none;color:var(--dim)}header a.logo{color:var(--fg);font-weight:600;font-size:19px;letter-spacing:-.02em}header .logo i{color:var(--red);font-style:normal}
+h1{font-size:clamp(32px,6.4vw,48px);line-height:1.08;letter-spacing:-.03em;font-weight:600;margin:56px 0 16px;text-wrap:balance}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.015em;font-weight:600;margin:56px 0 12px}h3{font-size:15px;color:var(--dim);font-weight:500;margin:32px 0 4px}
+p{margin:0 0 14px;max-width:62ch}.dim{color:var(--dim)}
+input{width:100%;padding:17px 18px;margin:10px 0 0;border:1px solid #3F3F46;border-radius:14px;background:var(--card);color:var(--fg);font:inherit;font-size:19px;outline:none}
+input:focus-visible{border-color:var(--fg)}input::placeholder{color:#71717A}
+label{display:block;margin-top:28px;color:var(--dim);font-size:15px}
+#out{min-height:72px;padding:16px 2px 0;font-size:19px}#out small{display:block;color:var(--dim);font-size:15px;margin-top:3px}
+.bar{display:flex;gap:3px;height:10px;margin:30px 0 0}.bar i{border-radius:3px;min-width:4px}
+.num{display:grid;grid-template-columns:repeat(4,1fr);gap:18px 20px;margin:16px 0 0}
+.num b{display:block;font-size:27px;line-height:1.15;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.num span{color:var(--dim);font-size:14px;line-height:1.35;display:block;margin-top:2px}
+.card{display:block;margin:34px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:var(--card);text-decoration:none}.card b{font-weight:600;display:block}.card span{color:var(--dim);font-size:15px}a.card:hover{border-color:#52525B}
+ul.t{list-style:none;margin:0;padding:0}ul.t li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line)}ul.t a,.rest a{text-decoration:none}ul.t a:hover,.rest a:hover{text-decoration:underline}
+.rest{padding:10px 0 0;font-size:15px;color:var(--dim);max-width:none;margin:0}.rest a{color:var(--fg)}
+.s{white-space:nowrap;font-size:15px}.s.ok{color:var(--ok)}.s.mid{color:var(--mid)}.s.bad{color:var(--bad)}.s.geo{color:var(--geo)}.s.none{color:#71717A}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--dim);font-weight:500}td:first-child{overflow-wrap:anywhere}td .s{white-space:normal}
+code{font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--card);padding:2px 6px;border-radius:6px;word-break:break-all}
+.big{font-size:20px;margin:0}.cta{display:inline-block;margin:8px 0 0;padding:14px 22px;border-radius:14px;background:var(--fg);color:var(--bg);text-decoration:none;font-weight:600}.cta:hover{background:#fff}
+footer{margin-top:80px;padding-top:22px;padding-bottom:44px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}footer p{margin:0 0 8px}
+@media(max-width:560px){body{font-size:16px}h1{margin-top:42px}.num{grid-template-columns:1fr 1fr}h2{margin-top:46px}}
+</style></head><body>
+<header><a class="logo" href="https://noirvpn.pro/?utm_source=github">noir<i>.</i></a></header>
+<main><h1>Открытые проекты Noir</h1><p>Мы делаем VPN для России и каждый день меряем, что здесь работает, а что нет. То, что пригодится не только нам, лежит в открытом доступе.</p><a class="card" style="margin-top:12px" href="https://noir-vpn.github.io/chto-otkryvaetsya/"><b>Открывается ли сайт в России</b><span>Каждую ночь проверяем около 12 тысяч сайтов с домашнего интернета. Поиск и списки для роутеров.</span></a><a class="card" style="margin-top:12px" href="https://noir-vpn.github.io/chto-otkryvaetsya/wikipedia/"><b>Википедия по минутам</b><span>Открываем её каждые 20 секунд и показываем, когда она пропадает.</span></a><a class="card" style="margin-top:12px" href="https://noir-vpn.github.io/chto-otkryvaetsya/pyat-minut/"><b>VPN отваливается на пять минут и оживает сам</b><span>Причина и что поменять в приложении.</span></a></main>
+<footer><p><a href="https://noirvpn.pro/?utm_source=github">Noir</a>, VPN для России. <a href="https://github.com/noir-vpn">Код и данные на GitHub</a>.</p></footer>
+</body></html>

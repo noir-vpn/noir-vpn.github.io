@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://noir-vpn.github.io/chto-otkryvaetsya/sitemap.xml
